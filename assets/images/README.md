@@ -1,0 +1,2 @@
+# Images
+Place image assets here (.png, .jpg, .svg)

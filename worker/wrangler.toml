@@ -1,0 +1,33 @@
+name = "fly-worker"
+main = "worker.js"
+compatibility_date = "2025-08-21"
+compatibility_flags = ["nodejs_compat"]
+
+[env.production]
+name = "fly-worker"
+routes = [
+  { pattern = "fly-api.blacksitelabs.io/*", zone_name = "blacksitelabs.io" }
+]
+
+[[kv_namespaces]]
+binding = "FIRESTORE"
+id = "43cc7658ee61462495707e2b9df7cce5"
+preview_id = "YOUR_PREVIEW_KV_ID"
+
+[[durable_objects.bindings]]
+name = "VENUE_PRESENCE"
+class_name = "VenuePresenceDO"
+script_name = "fly-worker"
+
+[[migrations]]
+tag = "v1"
+new_classes = ["VenuePresenceDO"]
+
+[vars]
+FIREBASE_PROJECT_ID = "fly-fans-app"
+
+# Secrets to be set via wrangler:
+# wrangler secret put JWT_SECRET
+# wrangler secret put GOOGLE_MAPS_API_KEY
+# wrangler secret put STRIPE_SECRET_KEY
+# wrangler secret put STRIPE_WEBHOOK_SECRET

@@ -1,0 +1,23 @@
+{
+  "name": "fly-worker",
+  "version": "1.0.0",
+  "description": "FLY (Fans Like You) Cloudflare Worker",
+  "main": "worker.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "hono": "^3.11.0",
+    "jose": "^5.2.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.0.0",
+    "wrangler": "^3.0.0",
+    "vitest": "^1.0.0"
+  },
+  "author": "Kori Willis",
+  "license": "MIT"
+}
