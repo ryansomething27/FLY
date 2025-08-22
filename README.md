@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # FLY - Fans Like You
 
 ## Auth Flow Implementation
@@ -186,3 +187,7 @@ FIREBASE_PROJECT_ID=fly-fans-app
 Lead Developer: Bridget Thomas
 Backend: Kori Smith
 Project Manager: Ryan Glomboske
+=======
+# FLY
+Fans Like You (FLY) – sports fan meetup and venue discovery app
+>>>>>>> ad748b5dc9ee8e543fb6259dc09aa149f8eede5b
